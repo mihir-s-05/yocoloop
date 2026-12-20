@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+*.egg-info/
+build/
+dist/
+.env
+.env.*
+!.env.example
+
+# Training outputs and local model weights
+runs/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.jsonl
+*.log
